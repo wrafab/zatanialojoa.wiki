@@ -1,17 +1,54 @@
 # Exercises from the book:
 ## Exercise 2:
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_0314.jpg" width="400" height="300" />
+
 ## Exercise 3:
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_0315.jpg" width="400" height="300" />
+
 ## Exercise 4:
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_0313.jpg" width="400" height="300" />
+
 ## Exercise 6:
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_0317.jpg" width="400" height="300" />
+
 ## Exercise 7:
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_0321.jpg" width="400" height="300" />
+
 ## Exercise 8:
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_0323.jpg" width="400" height="300" />
+
 ## Exercise 9:
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_0326.jpg" width="400" height="300" />
+
 ## Exercise 10:
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_0328.jpg" width="400" height="300" />
+
+## Exercise 11:
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_0329.jpg" width="400" height="300" />
+
+## Exercise 12:
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_7264.jpg" width="400" height="300" />
+
+## Exercise 13:
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_2629.jpg" width="400" height="300" />
+
+## Exercise 14:
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_3107.jpg" width="400" height="300" />
+
+## Exercise 15:
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_0342.MOV" width="400" height="300" />
+
+## Exercise 16:
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_0350.jpg" width="400" height="300" />
+
+## Exercise 17:
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_4616.jpg" width="400" height="300" />
+
+## Exercise 18:
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_8775.jpg" width="400" height="300" />
+
+## Exercise 19:
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_8136.jpg" width="400" height="300" />
+
+## Exercise 20:
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/electronics/IMG_4497.jpg" width="400" height="300" />
