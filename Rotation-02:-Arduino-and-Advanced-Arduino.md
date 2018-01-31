@@ -7,3 +7,57 @@
 
 ## Exercise CIRC-12:
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0388.jpg" width="400" height="300" />
+
+# Inventor's Kit exercises:
+## Project 1 - Light:
+### Circuit 1A
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+### Circuit 1B
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+### Circuit 1C
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+### Circuit 1D
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+## Project 2 - Sound:
+### Circuit 2A
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+### Circuit 2B
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+### Circuit 2C
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+## Project 3 - Motion:
+### Circuit 3A
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+### Circuit 3B
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+### Circuit 3C
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+## Project 4 - Display:
+### Circuit 4A
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+### Circuit 4B
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+### Circuit 4C
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+## Project 5 - Robot:
+### Circuit 5A
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+### Circuit 5B
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
+
+### Circuit 5C
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0383.jpg" width="400" height="300" />
