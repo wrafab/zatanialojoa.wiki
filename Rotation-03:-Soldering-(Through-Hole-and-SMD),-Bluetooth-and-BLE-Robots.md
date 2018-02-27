@@ -20,3 +20,7 @@
 
 ## NeoPixel LED:
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0393.jpg" width="400" height="300" />
+
+# Bluetooth Robot:
+## Bongster 2.0:
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/arduino/IMG_0393.jpg" width="400" height="300" />
