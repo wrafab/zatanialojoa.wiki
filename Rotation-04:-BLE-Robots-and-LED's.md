@@ -14,7 +14,7 @@
 
 ## RGB LED Sound and Music Visualizer and Addressable LED Strips
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/robotleds/IMG_0537.JPG" width="300" height="400" />
-<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/robotleds/IMG_1195..JPG" width="300" height="400" />
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/robotleds/IMG_1195.JPG" width="300" height="400" />
 
 ## LED Matrix and 7 Segment Displays
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/robotleds/IMG_0510.JPG" width="400" height="300" />
