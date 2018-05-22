@@ -9,6 +9,7 @@ Welding is a process that fuses to  metals together, it works by warming both me
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/weldbad.jpg" width="400" height="300" />
 
 ### Images:
-Once I had my design made in Fusion 360, I cut it with the laser cutter getting the result seen in the image.
+These are some images of my group and I welding:
 
-<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/IMG_0563.JPG" width="400" height="300" />
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/us1.JPG" width="400" height="300" />
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/us2.JPG" width="400" height="300" />
