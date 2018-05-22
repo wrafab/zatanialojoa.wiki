@@ -20,3 +20,10 @@ Dye-Sublimation printing is a method in which we print on a transfer paper with 
 
 ### Sublimation Slippers:
 For my sublimation project, I decided to make some beach slippers.
+
+# CNC Router:
+### Cutting Board:
+For this project I made an inlay cutting board with the CNC Router. I used Easel to design the inlay.
+
+### Sign:
+For this project I made a sign with my name in the big CNC Router in the back room.
