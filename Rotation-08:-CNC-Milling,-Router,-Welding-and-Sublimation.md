@@ -13,3 +13,10 @@ These are some images of my group and I welding:
 
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/us1.JPG" width="400" height="300" />
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/us2.JPG" width="400" height="300" />
+
+# Sublimation Printing:
+### Process of Sublimation:
+Dye-Sublimation printing is a method in which we print on a transfer paper with special ink that when you add heat and pressure to the paper it transfers the ink to whatever material it's in contact with. (Mugs, t-shirts, socks, water bottles, ties, etc...)
+
+### Sublimation Slippers:
+For my sublimation project, I decided to make some beach slippers.
