@@ -22,7 +22,7 @@ Dye-Sublimation printing is a method in which we print on a transfer paper with 
 For my sublimation project, I decided to make some beach slippers.
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/script.JPG" width="400" height="300" />
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/slip1.jpg" width="400" height="300" />
-<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/slip2.jpg" width="400" height="300" />
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/slip2.jpg" width="400" height="200" />
 
 # CNC Router:
 ### Cutting Board:
