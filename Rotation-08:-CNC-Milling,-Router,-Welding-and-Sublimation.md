@@ -32,4 +32,4 @@ For this project I made an inlay cutting board with the CNC Router. I used Easel
 
 ### Sign:
 For this project I made a sign with my name in the big CNC Router in the back room.
-<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/sign.jpg" width="400" height="300" />
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/sign.jpeg" width="400" height="300" />
