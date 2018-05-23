@@ -1,9 +1,11 @@
 # Raspberry Pi:
 ### AIY Voice Kit:
-Welding is a process that fuses to  metals together, it works by warming both metals at a really high temperature were they start to melt, and adding some filling material (automatically extruded) to the weld. Welding works because the pice you are working with is always grounded to the welding machine, and the extruder makes current go through, and when the filler metal touches the grounded metal it creates a spark (short circuit) that heats up both metal pieces.
+The first thing we made with the Raspberry Pi was assembling it and using the default code that ran the default Google Assistant.
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/pic22.jpg" width="400" height="300" />
 
 ### Voice user interface LED:
-<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/weldgood.jpg" width="400" height="300" />
+The second project was making the google assistant respond to one of our commands. We used the LED withing the AIY button to make it turn on with a command, to do so, we followed the tutorials.
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/pic11.jpg" width="400" height="300" />
 
-### Photobooth:
-<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/weldgood.jpg" width="400" height="300" />
+### Photo-booth:
+The last part of the project was making the AIY take a picture and snap it to twitter. We were able to make it do everything except for posting it on twitter as we had a credentials problem with my twitter account.
