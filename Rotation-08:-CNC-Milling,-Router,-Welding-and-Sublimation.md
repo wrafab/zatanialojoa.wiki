@@ -11,8 +11,8 @@ Welding is a process that fuses to  metals together, it works by warming both me
 ### Images:
 These are some images of my group and I welding:
 
-<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/us1.JPG" width="400" height="300" />
-<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/us2.JPG" width="400" height="300" />
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/us1.JPG" width="400" height="290" />
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/us2.JPG" width="400" height="290" />
 
 # Sublimation Printing:
 ### Process of Sublimation:
@@ -22,7 +22,7 @@ Dye-Sublimation printing is a method in which we print on a transfer paper with 
 For my sublimation project, I decided to make some beach slippers.
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/script.JPG" width="400" height="300" />
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/slip1.jpg" width="400" height="300" />
-<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/slip2.jpg" width="400" height="200" />
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/slip2.jpg" width="400" height="250" />
 
 # CNC Router:
 ### Cutting Board:
