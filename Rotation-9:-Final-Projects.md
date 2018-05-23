@@ -28,4 +28,4 @@ We spent a lot of time planing, designing and making the project, we worked all 
 We spent a lot of time planing, designing and making the project, we worked all the given class hours and extra out of class hours too.
 
 ### Images:
-<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/tank.jpg" width="400" height="300" rotation="90" />
+<img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/tank.jpg" width="440" height="300" />
