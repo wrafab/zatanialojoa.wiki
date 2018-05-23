@@ -25,7 +25,7 @@ The following if our material list:
 We spent a lot of time planing, designing and making the project, we worked all the given class hours and extra out of class hours too.
 
 ### What did I learn?
-We spent a lot of time planing, designing and making the project, we worked all the given class hours and extra out of class hours too.
+We learnt how aquaponics works, and how hard it can be to set up a fish tank aquaponic system. We also learnt manufacturing for the table, and design of the structure.
 
 ### Images:
 <img src="https://github.com/wrafab/zatanialojoa/blob/master/images/clock/tank.jpg" width="440" height="300" />
